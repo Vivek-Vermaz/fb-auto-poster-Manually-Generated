@@ -381,7 +381,7 @@
       "daily_target_reached": false,
       "images_left": 0,
       "last_inventory_alert": "2026-12-05",
-      "last_refresh": "2026-12-05T08:41:26.926993"
+      "last_refresh": "2026-12-05T17:39:50.428091"
     },
     "Chrome Cruiser": {
       "posted": [
@@ -1381,7 +1381,7 @@
       "daily_target_reached": false,
       "images_left": 14,
       "last_inventory_alert": "2026-12-05",
-      "last_refresh": "2026-12-05T08:41:23.789029"
+      "last_refresh": "2026-12-05T17:39:49.665495"
     },
     "Beautiful House": {
       "posted": [
@@ -2022,7 +2022,7 @@
       "daily_target_reached": false,
       "images_left": 22,
       "last_inventory_alert": "2026-06-27",
-      "last_refresh": "2026-12-05T08:41:24.763393"
+      "last_refresh": "2026-12-05T17:39:49.914941"
     },
     "manifest.yourdreamz": {
       "posted": [
@@ -2579,7 +2579,7 @@
       "daily_target_reached": false,
       "images_left": 11,
       "last_inventory_alert": "2026-12-05",
-      "last_refresh": "2026-12-05T08:41:25.022395"
+      "last_refresh": "2026-12-05T17:39:50.089791"
     },
     " Aging With Grace": {
       "posted": [
@@ -3087,9 +3087,9 @@
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 0,
-      "last_refresh": "2026-12-05T08:41:26.032475",
+      "last_refresh": "2026-12-05T17:39:50.168376",
       "last_inventory_alert": "2026-12-05"
     }
   },
-  "last_daily_report": "2026-12-04"
+  "last_daily_report": "2026-12-05"
 }
