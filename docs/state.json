@@ -376,12 +376,12 @@
         }
       ],
       "last_run": "2026-05-16T16:00:33.433309-04:00",
-      "day_date": "2026-12-31",
+      "day_date": "2027-01-01",
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 0,
-      "last_inventory_alert": "2026-12-31",
-      "last_refresh": "2027-01-01T01:06:58.950669"
+      "last_inventory_alert": "2027-01-01",
+      "last_refresh": "2027-01-01T09:08:24.884347"
     },
     "Chrome Cruiser": {
       "posted": [
@@ -921,7 +921,7 @@
         }
       ],
       "last_run": "2026-05-22T20:00:30.478154-04:00",
-      "day_date": "2026-12-31",
+      "day_date": "2027-01-01",
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 13,
@@ -1376,12 +1376,12 @@
         }
       ],
       "last_run": "2026-05-26T18:16:39.566470-04:00",
-      "day_date": "2026-12-31",
+      "day_date": "2027-01-01",
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 14,
-      "last_inventory_alert": "2026-12-31",
-      "last_refresh": "2027-01-01T01:05:44.331044"
+      "last_inventory_alert": "2027-01-01",
+      "last_refresh": "2027-01-01T09:08:21.879249"
     },
     "Beautiful House": {
       "posted": [
@@ -2017,12 +2017,12 @@
         }
       ],
       "last_run": "2026-05-26T18:16:39.566470-04:00",
-      "day_date": "2026-12-31",
+      "day_date": "2027-01-01",
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 22,
       "last_inventory_alert": "2026-06-27",
-      "last_refresh": "2027-01-01T01:06:07.723151"
+      "last_refresh": "2027-01-01T09:08:23.361194"
     },
     "manifest.yourdreamz": {
       "posted": [
@@ -2574,12 +2574,12 @@
         }
       ],
       "last_run": "2026-05-27T12:34:00.753085-04:00",
-      "day_date": "2026-12-31",
+      "day_date": "2027-01-01",
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 11,
-      "last_inventory_alert": "2026-12-31",
-      "last_refresh": "2027-01-01T01:06:33.780982"
+      "last_inventory_alert": "2027-01-01",
+      "last_refresh": "2027-01-01T09:08:23.577397"
     },
     " Aging With Grace": {
       "posted": [
@@ -3083,12 +3083,12 @@
         }
       ],
       "last_run": "2026-05-22T12:20:09.236496-04:00",
-      "day_date": "2026-12-31",
+      "day_date": "2027-01-01",
       "daily_count": 0,
       "daily_target_reached": false,
       "images_left": 0,
-      "last_refresh": "2027-01-01T01:06:58.664834",
-      "last_inventory_alert": "2026-12-31"
+      "last_refresh": "2027-01-01T09:08:24.263061",
+      "last_inventory_alert": "2027-01-01"
     }
   },
   "last_daily_report": "2026-12-20"
